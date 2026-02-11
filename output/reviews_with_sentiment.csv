@@ -1,0 +1,4 @@
+primary_key,title,review_text,sentiment,sentiment_tags,date,rating_out_of_5,source,reviewer_name,sort_filter
+RSAMPLE00000001,Great sound quality,"Audio quality is excellent and setup was easy.",Positive,"['Build Quality', 'Ease of Use']",2025-01-10,5.0,BestBuy Canada,Sample User 1,Most Relevant
+RSAMPLE00000002,Battery could be better,"Good product but battery drains quickly for my use.",Neutral,"['Battery']",2025-01-11,3.0,BestBuy Canada,Sample User 2,Newest
+RSAMPLE00000003,Not worth the price,"Too expensive for the features, expected more.",Negative,"['Price & Value']",2025-01-12,2.0,BestBuy Canada,Sample User 3,Lowest Rating
